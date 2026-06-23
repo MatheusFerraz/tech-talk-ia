@@ -1,0 +1,7 @@
+langchain==1.0.0a5
+langchain-core==0.3.76
+langchain-openai==0.3.33
+langsmith==0.4.29
+python-dotenv==1.1.1
+PyYAML==6.0.2
+pytest==8.3.4

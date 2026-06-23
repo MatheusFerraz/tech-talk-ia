@@ -1,0 +1,37 @@
+spring:
+  profiles:
+    active: dev
+  application:
+    name: aws-flash-cards
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    locations: classpath:db/migration,classpath:db/vendor/{vendor}
+    baseline-on-migrate: false
+  session:
+    store-type: jdbc
+    jdbc:
+      initialize-schema: never
+  mvc:
+    problem-details:
+      enabled: false
+
+server:
+  port: 8080
+  servlet:
+    session:
+      cookie:
+        http-only: true
+        same-site: lax
+        name: SESSION
+
+app:
+  public-base-url: ${APP_PUBLIC_BASE_URL:http://localhost:4200}
+  password-reset:
+    token-expiry-minutes: 30
+  lockout:
+    max-attempts: 5
+    window-minutes: 15
+    duration-minutes: 15

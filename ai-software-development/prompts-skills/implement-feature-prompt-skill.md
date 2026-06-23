@@ -1,0 +1,1 @@
+Baseado no @docs\PRD.md e no @docs\F01-user-authentication\ faça a implementação utilizando as skills apropriadas para cada contexto: angular-best-practices para o frontend e spring-boot-expert para o backend

@@ -1,0 +1,34 @@
+# Profile for integration tests using Testcontainers Postgres
+# Datasource properties are set via @DynamicPropertySource in each test class
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+  session:
+    jdbc:
+      initialize-schema: never
+  mail:
+    host: localhost
+    port: 3025
+    username: test
+    password: test
+    protocol: smtp
+    properties:
+      mail:
+        smtp:
+          auth: false
+          starttls:
+            enable: false
+
+app:
+  public-base-url: http://localhost:4200
+  lockout:
+    max-attempts: 5
+    window-minutes: 15
+    duration-minutes: 15
+
+logging:
+  level:
+    com.awsflashcards: INFO
+    org.flywaydb: INFO
