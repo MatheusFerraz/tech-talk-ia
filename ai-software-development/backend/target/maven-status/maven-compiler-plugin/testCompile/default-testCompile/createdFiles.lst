@@ -1,5 +1,0 @@
-com\awsflashcards\auth\AuthControllerWebMvcTest.class
-com\awsflashcards\auth\LockoutPolicyTest.class
-com\awsflashcards\auth\AuthServiceTest.class
-com\awsflashcards\auth\PasswordResetIntegrationTest.class
-com\awsflashcards\auth\AuthIntegrationTest.class
